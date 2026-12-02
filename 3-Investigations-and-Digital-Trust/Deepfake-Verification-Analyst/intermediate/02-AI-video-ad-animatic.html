@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AI video ad — animatic</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0b0e18;color:#fff;overflow:hidden}
+.scene{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:8vw;background:linear-gradient(135deg,red,#0b0e18)}
+.scene.on{display:flex} .k{text-transform:uppercase;letter-spacing:.2em;opacity:.7;font-size:14px}
+.scene h1{font-size:6vw;margin:.2em 0} .scene p{font-size:2.4vw;max-width:70%;line-height:1.4;opacity:.95}
+.bar{position:fixed;bottom:0;left:0;height:6px;background:#fff;width:0;animation:prog 4s linear infinite}
+@keyframes prog{from{width:0}to{width:100%}}
+.tag{position:fixed;top:24px;right:32px;font-weight:800;opacity:.85}
+</style></head><body>
+<div class="tag">@nexlevr</div>
+<section class="scene on"><div class="k">Title</div><h1>AI video ad</h1><p>Make a short ad with AI tools.</p></section><section class="scene"><div class="k">Scene 1</div><h1>Step 1</h1><p>Create a 15–30 second video ad for a brand using AI tools (script, voiceover, visuals).</p></section><section class="scene"><div class="k">Scene 2</div><h1>Step 2</h1><p>Document every tool and step.</p></section><section class="scene"><div class="k">Close</div><h1>Done criteria</h1><p>A finished AI-assisted video ad and a list of tools and steps.</p></section>
+<div class="bar"></div>
+<script>
+const s=[...document.querySelectorAll('.scene')];let i=0;
+setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on');
+document.querySelector('.bar').style.animation='none';void document.querySelector('.bar').offsetWidth;
+document.querySelector('.bar').style.animation='prog 4s linear infinite';},4000);
+</script></body></html>

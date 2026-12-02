@@ -57,3 +57,10 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`02-Run-a-real-AI-pilot.csv`](./02-Run-a-real-AI-pilot.csv) — Spreadsheet (CSV)
+- [`02-Run-a-real-AI-pilot.xlsx`](./02-Run-a-real-AI-pilot.xlsx) — Spreadsheet (XLSX)
+- [`02-Run-a-real-AI-pilot-post.md`](./02-Run-a-real-AI-pilot-post.md) — Post caption
+- [`02-Run-a-real-AI-pilot-post.png`](./02-Run-a-real-AI-pilot-post.png) — Post graphic (PNG)

@@ -59,3 +59,8 @@ Bean & Brew is a 3-person specialty coffee shop doing ~120 covers a week, sellin
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`01-Organise-a-brand-s-content.csv`](./01-Organise-a-brand-s-content.csv) — Spreadsheet (CSV)
+- [`01-Organise-a-brand-s-content.xlsx`](./01-Organise-a-brand-s-content.xlsx) — Spreadsheet (XLSX)

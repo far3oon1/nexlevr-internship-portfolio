@@ -57,3 +57,7 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`01-Awareness-campaign-plan.pptx`](./01-Awareness-campaign-plan.pptx) — Slide deck (PPTX)

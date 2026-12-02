@@ -21,3 +21,8 @@
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`01-AI-short-film-storyboard.md`](./01-AI-short-film-storyboard.md) — Storyboard
+- [`01-AI-short-film-animatic.html`](./01-AI-short-film-animatic.html) — Animatic (3 scenes)

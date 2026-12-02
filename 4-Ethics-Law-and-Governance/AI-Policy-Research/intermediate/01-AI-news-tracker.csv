@@ -1,0 +1,21 @@
+ID,Item / Response,Metric,Value,Segment,Notes
+R001,Output #1,Accuracy,3,Captions,flagged
+R002,Output #2,Voice,1,Emails,
+R003,Output #3,Clarity,2,Product,
+R004,Output #4,Accuracy,1,Captions,
+R005,Output #5,Voice,2,Emails,minor edit
+R006,Output #6,Clarity,2,Product,flagged
+R007,Output #7,Accuracy,2,Captions,minor edit
+R008,Output #8,Voice,1,Emails,minor edit
+R009,Output #9,Clarity,2,Product,minor edit
+R010,Output #10,Accuracy,2,Captions,minor edit
+R011,Output #11,Voice,2,Emails,flagged
+R012,Output #12,Clarity,2,Product,
+R013,Output #13,Accuracy,2,Captions,minor edit
+R014,Output #14,Voice,2,Emails,flagged
+R015,Output #15,Clarity,2,Product,
+R016,Output #16,Accuracy,2,Captions,flagged
+R017,Output #17,Voice,2,Emails,flagged
+R018,Output #18,Clarity,1,Product,
+R019,Output #19,Accuracy,1,Captions,flagged
+R020,Output #20,Voice,1,Emails,minor edit

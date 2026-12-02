@@ -42,3 +42,8 @@ Lumen Botanics is a direct-to-consumer skincare brand selling on its own site an
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`02-AI-video-ad-storyboard.md`](./02-AI-video-ad-storyboard.md) — Storyboard
+- [`02-AI-video-ad-animatic.html`](./02-AI-video-ad-animatic.html) — Animatic (4 scenes)

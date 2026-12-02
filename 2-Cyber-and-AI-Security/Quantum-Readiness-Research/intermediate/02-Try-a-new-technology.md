@@ -41,3 +41,8 @@
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`02-Try-a-new-technology-storyboard.md`](./02-Try-a-new-technology-storyboard.md) — Storyboard
+- [`02-Try-a-new-technology-animatic.html`](./02-Try-a-new-technology-animatic.html) — Animatic (3 scenes)

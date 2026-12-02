@@ -57,3 +57,8 @@ order_id,date,product,category,qty,unit_price,country,customer_email
 **Summary tab:** `=SUMPRODUCT(qty,unit_price)` (revenue), `=COUNTA(order_id)` (orders), `=AVERAGE(...)` (avg order), plus a `category × revenue` pivot and a revenue-by-month line chart.
 
 **Insight & recommendation.** Trail Runner 2 leads on revenue, socks sell in multiples (~3.3 avg qty) and are a natural attach; repeat buyers are few, so a simple "next order" email is the cheapest retention win.
+
+## Artifacts
+
+- [`03-Social-listening-basics.csv`](./03-Social-listening-basics.csv) — Spreadsheet (CSV)
+- [`03-Social-listening-basics.xlsx`](./03-Social-listening-basics.xlsx) — Spreadsheet (XLSX)

@@ -61,3 +61,10 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`03-Prompting-techniques-compared.csv`](./03-Prompting-techniques-compared.csv) — Spreadsheet (CSV)
+- [`03-Prompting-techniques-compared.xlsx`](./03-Prompting-techniques-compared.xlsx) — Spreadsheet (XLSX)
+- [`03-Prompting-techniques-compared-post.md`](./03-Prompting-techniques-compared-post.md) — Post caption
+- [`03-Prompting-techniques-compared-post.png`](./03-Prompting-techniques-compared-post.png) — Post graphic (PNG)

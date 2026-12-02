@@ -59,3 +59,8 @@ Northwind Outfitters is a small e-commerce store with an orders export (order_id
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`03-Clean-a-messy-dataset.csv`](./03-Clean-a-messy-dataset.csv) — Spreadsheet (CSV)
+- [`03-Clean-a-messy-dataset.xlsx`](./03-Clean-a-messy-dataset.xlsx) — Spreadsheet (XLSX)

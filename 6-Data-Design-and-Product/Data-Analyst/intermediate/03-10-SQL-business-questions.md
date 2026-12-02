@@ -47,3 +47,7 @@ Northwind Outfitters is a small e-commerce store with an orders export (order_id
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`03-10-SQL-business-questions.sql`](./03-10-SQL-business-questions.sql) — Source code

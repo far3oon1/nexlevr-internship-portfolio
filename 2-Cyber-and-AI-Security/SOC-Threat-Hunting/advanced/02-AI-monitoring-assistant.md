@@ -50,3 +50,8 @@ BEFORE                         AFTER
 **Why each change helps.** The single CTA removes choice paralysis; the proof row answers "can I trust this?"; the mobile frame carries the same hierarchy.
 
 **Export:** PNG/PDF per frame + share link; post the before/after and tag @nexlevr.
+
+## Artifacts
+
+- [`02-AI-monitoring-assistant.py`](./02-AI-monitoring-assistant.py) — Source code
+- [`02-AI-monitoring-assistant.html`](./02-AI-monitoring-assistant.html) — Design mockup (HTML)

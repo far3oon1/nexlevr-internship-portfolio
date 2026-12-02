@@ -57,3 +57,7 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`01-Full-website-performance-report.pptx`](./01-Full-website-performance-report.pptx) — Slide deck (PPTX)

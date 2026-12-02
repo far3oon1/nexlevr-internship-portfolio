@@ -56,3 +56,9 @@ if __name__ == "__main__":
 **Run:** `pip install -r requirements.txt && python src/main.py`
 
 **README:** what it does · demo screenshot/GIF · setup commands · env vars in `.env.example` (no secrets) · **proof:** one passing `pytest` test plus a recorded demo.
+
+## Artifacts
+
+- [`01-Reputation-tracker.csv`](./01-Reputation-tracker.csv) — Spreadsheet (CSV)
+- [`01-Reputation-tracker.xlsx`](./01-Reputation-tracker.xlsx) — Spreadsheet (XLSX)
+- [`01-Reputation-tracker.py`](./01-Reputation-tracker.py) — Source code

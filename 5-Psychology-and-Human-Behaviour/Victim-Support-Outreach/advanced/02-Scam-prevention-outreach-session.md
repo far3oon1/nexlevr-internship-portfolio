@@ -20,3 +20,7 @@
 | 55–60m | Wrap | one takeaway + 3-question feedback form |
 
 **Materials:** laptops, template doc, one worked example, feedback form.
+
+## Artifacts
+
+- [`02-Scam-prevention-outreach-session-workshop.html`](./02-Scam-prevention-outreach-session-workshop.html) — Workshop handout (HTML)

@@ -50,3 +50,7 @@ BEFORE                         AFTER
 **Confidence.** Medium — the public facts line up across sources; anything self-reported is flagged below.
 
 **Caveats.** Figures on the site are self-reported; review volume is small, so read sentiment as directional.
+
+## Artifacts
+
+- [`02-Prototype-and-test.html`](./02-Prototype-and-test.html) — Design mockup (HTML)

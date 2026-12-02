@@ -50,3 +50,7 @@ Bean & Brew is a 3-person specialty coffee shop doing ~120 covers a week, sellin
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`01-Your-first-tool-using-AI.js`](./01-Your-first-tool-using-AI.js) — Source code

@@ -41,3 +41,8 @@ Nexlevr is a free proof-of-work internship platform for students that partners w
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`01-Client-onboarding-course-storyboard.md`](./01-Client-onboarding-course-storyboard.md) — Storyboard
+- [`01-Client-onboarding-course-animatic.html`](./01-Client-onboarding-course-animatic.html) — Animatic (3 scenes)

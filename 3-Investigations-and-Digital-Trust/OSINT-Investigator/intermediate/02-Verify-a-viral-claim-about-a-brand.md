@@ -50,3 +50,8 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`02-Verify-a-viral-claim-about-a-brand-post.md`](./02-Verify-a-viral-claim-about-a-brand-post.md) — Post caption
+- [`02-Verify-a-viral-claim-about-a-brand-post.png`](./02-Verify-a-viral-claim-about-a-brand-post.png) — Post graphic (PNG)

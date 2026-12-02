@@ -49,3 +49,7 @@ Maple is a B2B SaaS with users in the EU and India that stores names, emails and
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`02-Privacy-friendly-analytics.py`](./02-Privacy-friendly-analytics.py) — Source code

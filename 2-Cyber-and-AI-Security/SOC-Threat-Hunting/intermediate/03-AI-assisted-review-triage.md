@@ -57,3 +57,8 @@ PayNest is a prepaid-wallet fintech app with a public web dashboard, a support c
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`03-AI-assisted-review-triage.csv`](./03-AI-assisted-review-triage.csv) — Spreadsheet (CSV)
+- [`03-AI-assisted-review-triage.xlsx`](./03-AI-assisted-review-triage.xlsx) — Spreadsheet (XLSX)

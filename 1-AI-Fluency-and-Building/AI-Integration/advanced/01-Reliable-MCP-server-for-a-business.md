@@ -50,3 +50,7 @@ This audit covers your own public footprint (name, email, usernames) across sear
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`01-Reliable-MCP-server-for-a-business.sql`](./01-Reliable-MCP-server-for-a-business.sql) — Source code

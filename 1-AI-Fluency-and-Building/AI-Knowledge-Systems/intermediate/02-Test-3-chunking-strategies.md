@@ -57,3 +57,8 @@ order_id,date,product,category,qty,unit_price,country,customer_email
 **Confidence.** Medium — the public facts line up across sources; anything self-reported is flagged below.
 
 **Caveats.** Figures on the site are self-reported; review volume is small, so read sentiment as directional.
+
+## Artifacts
+
+- [`02-Test-3-chunking-strategies.csv`](./02-Test-3-chunking-strategies.csv) — Spreadsheet (CSV)
+- [`02-Test-3-chunking-strategies.xlsx`](./02-Test-3-chunking-strategies.xlsx) — Spreadsheet (XLSX)

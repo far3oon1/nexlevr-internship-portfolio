@@ -1,0 +1,9 @@
+ID,Item / Response,Metric,Value,Segment,Notes
+R001,Output #1,Accuracy,2,Captions,
+R002,Output #2,Voice,2,Emails,minor edit
+R003,Output #3,Clarity,3,Product,flagged
+R004,Output #4,Accuracy,2,Captions,flagged
+R005,Output #5,Voice,2,Emails,flagged
+R006,Output #6,Clarity,3,Product,flagged
+R007,Output #7,Accuracy,1,Captions,flagged
+R008,Output #8,Voice,2,Emails,flagged

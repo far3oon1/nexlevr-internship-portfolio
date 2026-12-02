@@ -1,0 +1,9 @@
+Check,What good looks like,Weight,Result,Pass (Y/N),Notes
+Factual accuracy,Every claim traceable,3,Pass,Y,flagged
+Brand voice,"Warm, plain-spoken",2,Pass,N,minor edit
+Clarity,One idea per sentence,2,Pass,Y,flagged
+Originality,Not a generic template,1,Pass,Y,flagged
+Call to action,Single clear next step,3,Review,Y,flagged
+Compliance,No unverifiable claim,2,Pass,N,
+Tone consistency,Matches house style,3,Pass,Y,trimmed
+Source cited,Named source present,2,Pass,Y,trimmed

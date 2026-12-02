@@ -50,3 +50,8 @@ BEFORE                         AFTER
 **Why each change helps.** The single CTA removes choice paralysis; the proof row answers "can I trust this?"; the mobile frame carries the same hierarchy.
 
 **Export:** PNG/PDF per frame + share link; post the before/after and tag @nexlevr.
+
+## Artifacts
+
+- [`01-Nexlevr-internal-tool.sql`](./01-Nexlevr-internal-tool.sql) — Source code
+- [`01-Nexlevr-internal-tool.html`](./01-Nexlevr-internal-tool.html) — Design mockup (HTML)

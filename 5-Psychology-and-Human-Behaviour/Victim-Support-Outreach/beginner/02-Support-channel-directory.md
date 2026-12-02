@@ -60,3 +60,8 @@ FocusFlow is a productivity app for students and remote workers with a 7-day str
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`02-Support-channel-directory.csv`](./02-Support-channel-directory.csv) — Spreadsheet (CSV)
+- [`02-Support-channel-directory.xlsx`](./02-Support-channel-directory.xlsx) — Spreadsheet (XLSX)

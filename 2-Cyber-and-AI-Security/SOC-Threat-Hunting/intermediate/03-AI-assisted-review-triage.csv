@@ -1,0 +1,31 @@
+Check,What good looks like,Weight,Result,Pass (Y/N),Notes
+Factual accuracy #1,Every claim traceable,3,Pass,N,minor edit
+Brand voice #2,"Warm, plain-spoken",2,Pass,Y,trimmed
+Clarity #3,One idea per sentence,2,Pass,Y,flagged
+Originality #4,Not a generic template,1,Review,Y,flagged
+Call to action #5,Single clear next step,3,Pass,Y,flagged
+Compliance #6,No unverifiable claim,2,Pass,N,flagged
+Tone consistency #7,Matches house style,3,Review,Y,minor edit
+Source cited #8,Named source present,2,Pass,N,trimmed
+No hype #9,No superlatives,2,Pass,Y,trimmed
+Reading level #10,Grade 8 or below,1,Pass,Y,flagged
+Actionable next step #11,One CTA only,3,Pass,N,flagged
+No hallucinated claim #12,Checked against data,2,Review,N,trimmed
+Factual accuracy #13,Every claim traceable,3,Pass,N,minor edit
+Brand voice #14,"Warm, plain-spoken",2,Pass,Y,flagged
+Clarity #15,One idea per sentence,2,Pass,Y,flagged
+Originality #16,Not a generic template,1,Pass,Y,minor edit
+Call to action #17,Single clear next step,3,Pass,Y,minor edit
+Compliance #18,No unverifiable claim,2,Review,Y,trimmed
+Tone consistency #19,Matches house style,3,Review,Y,trimmed
+Source cited #20,Named source present,2,Review,N,minor edit
+No hype #21,No superlatives,2,Pass,Y,
+Reading level #22,Grade 8 or below,1,Review,Y,minor edit
+Actionable next step #23,One CTA only,3,Review,Y,minor edit
+No hallucinated claim #24,Checked against data,2,Pass,N,minor edit
+Factual accuracy #25,Every claim traceable,3,Review,Y,trimmed
+Brand voice #26,"Warm, plain-spoken",2,Review,N,minor edit
+Clarity #27,One idea per sentence,2,Review,N,flagged
+Originality #28,Not a generic template,1,Pass,Y,trimmed
+Call to action #29,Single clear next step,3,Pass,Y,trimmed
+Compliance #30,No unverifiable claim,2,Pass,Y,minor edit

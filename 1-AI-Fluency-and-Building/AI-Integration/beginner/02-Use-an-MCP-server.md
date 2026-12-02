@@ -41,3 +41,8 @@ Bean & Brew is a 3-person specialty coffee shop doing ~120 covers a week, sellin
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`02-Use-an-MCP-server-storyboard.md`](./02-Use-an-MCP-server-storyboard.md) — Storyboard
+- [`02-Use-an-MCP-server-animatic.html`](./02-Use-an-MCP-server-animatic.html) — Animatic (3 scenes)

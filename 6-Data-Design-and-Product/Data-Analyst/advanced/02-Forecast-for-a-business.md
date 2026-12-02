@@ -57,3 +57,7 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`02-Forecast-for-a-business.pptx`](./02-Forecast-for-a-business.pptx) — Slide deck (PPTX)

@@ -30,3 +30,8 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`03-Join-a-public-AI-challenge-post.md`](./03-Join-a-public-AI-challenge-post.md) — Post caption
+- [`03-Join-a-public-AI-challenge-post.png`](./03-Join-a-public-AI-challenge-post.png) — Post graphic (PNG)

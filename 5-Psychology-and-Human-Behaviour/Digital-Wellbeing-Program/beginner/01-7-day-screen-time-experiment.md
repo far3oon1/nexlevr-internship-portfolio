@@ -50,3 +50,8 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`01-7-day-screen-time-experiment-post.md`](./01-7-day-screen-time-experiment-post.md) — Post caption
+- [`01-7-day-screen-time-experiment-post.png`](./01-7-day-screen-time-experiment-post.png) — Post graphic (PNG)

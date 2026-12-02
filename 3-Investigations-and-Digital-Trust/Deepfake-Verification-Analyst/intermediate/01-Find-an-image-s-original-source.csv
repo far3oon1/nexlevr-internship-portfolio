@@ -1,0 +1,9 @@
+Option,Criterion 1,Criterion 2,Criterion 3,Weighted score,Decision
+Option 1,7,4,6,20,Reject
+Option 2,7,8,9,24,Adopt
+Option 3,7,5,6,22,Reject
+Option 4,4,7,6,26,Reject
+Option 5,9,5,7,18,Pilot
+Option 6,7,8,8,26,Pilot
+Option 7,4,9,7,18,Reject
+Option 8,5,4,6,22,Hold

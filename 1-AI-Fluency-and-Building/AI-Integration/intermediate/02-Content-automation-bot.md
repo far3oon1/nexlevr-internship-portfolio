@@ -41,3 +41,9 @@ if __name__ == "__main__":
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`02-Content-automation-bot.py`](./02-Content-automation-bot.py) — Source code
+- [`02-Content-automation-bot-storyboard.md`](./02-Content-automation-bot-storyboard.md) — Storyboard
+- [`02-Content-automation-bot-animatic.html`](./02-Content-automation-bot-animatic.html) — Animatic (3 scenes)

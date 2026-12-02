@@ -48,3 +48,8 @@ the single next step
 | 55–60m | Wrap | one takeaway + 3-question feedback form |
 
 **Materials:** laptops, template doc, one worked example, feedback form.
+
+## Artifacts
+
+- [`01-Run-an-AI-at-Work-workshop.pptx`](./01-Run-an-AI-at-Work-workshop.pptx) — Slide deck (PPTX)
+- [`01-Run-an-AI-at-Work-workshop-workshop.html`](./01-Run-an-AI-at-Work-workshop-workshop.html) — Workshop handout (HTML)

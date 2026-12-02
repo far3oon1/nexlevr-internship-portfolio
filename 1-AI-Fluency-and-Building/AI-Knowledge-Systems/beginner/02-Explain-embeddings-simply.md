@@ -53,3 +53,8 @@ export default function Section() {
 **Run:** `npm install && npm run dev` — deploy on Vercel; screenshot on a 375px phone.
 
 **README:** what it does · demo screenshot/GIF · setup commands · env vars in `.env.example` (no secrets) · **proof:** Lighthouse pass on mobile + a screenshot at 375px.
+
+## Artifacts
+
+- [`02-Explain-embeddings-simply.js`](./02-Explain-embeddings-simply.js) — Source code
+- [`02-Explain-embeddings-simply.html`](./02-Explain-embeddings-simply.html) — Design mockup (HTML)

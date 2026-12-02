@@ -48,3 +48,8 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`03-Focus-and-productivity-workshop.pptx`](./03-Focus-and-productivity-workshop.pptx) — Slide deck (PPTX)
+- [`03-Focus-and-productivity-workshop-workshop.html`](./03-Focus-and-productivity-workshop-workshop.html) — Workshop handout (HTML)

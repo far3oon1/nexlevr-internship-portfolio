@@ -51,3 +51,9 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`03-Monthly-reputation-digest.html`](./03-Monthly-reputation-digest.html) — Design mockup (HTML)
+- [`03-Monthly-reputation-digest-post.md`](./03-Monthly-reputation-digest-post.md) — Post caption
+- [`03-Monthly-reputation-digest-post.png`](./03-Monthly-reputation-digest-post.png) — Post graphic (PNG)

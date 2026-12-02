@@ -42,3 +42,9 @@ BEFORE                         AFTER
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`02-AI-visual-campaign.html`](./02-AI-visual-campaign.html) — Design mockup (HTML)
+- [`02-AI-visual-campaign-storyboard.md`](./02-AI-visual-campaign-storyboard.md) — Storyboard
+- [`02-AI-visual-campaign-animatic.html`](./02-AI-visual-campaign-animatic.html) — Animatic (3 scenes)

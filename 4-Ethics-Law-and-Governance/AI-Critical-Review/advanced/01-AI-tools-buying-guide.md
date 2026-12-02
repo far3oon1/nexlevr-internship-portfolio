@@ -57,3 +57,7 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`01-AI-tools-buying-guide.pptx`](./01-AI-tools-buying-guide.pptx) — Slide deck (PPTX)

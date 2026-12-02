@@ -50,3 +50,7 @@ FocusFlow is a productivity app for students and remote workers with a 7-day str
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`03-Redesign-a-dark-pattern.html`](./03-Redesign-a-dark-pattern.html) — Design mockup (HTML)

@@ -50,3 +50,8 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`03-Fact-check-the-AI-post.md`](./03-Fact-check-the-AI-post.md) — Post caption
+- [`03-Fact-check-the-AI-post.png`](./03-Fact-check-the-AI-post.png) — Post graphic (PNG)

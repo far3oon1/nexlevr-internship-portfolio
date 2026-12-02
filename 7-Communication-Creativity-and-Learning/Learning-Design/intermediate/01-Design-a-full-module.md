@@ -57,3 +57,7 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`01-Design-a-full-module.pptx`](./01-Design-a-full-module.pptx) — Slide deck (PPTX)

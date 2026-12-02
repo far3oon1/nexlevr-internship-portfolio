@@ -64,3 +64,9 @@ time, tools, people
 the single next step
 
 **Design rule:** one idea per slide, strong titles, one visual each.
+
+## Artifacts
+
+- [`02-Social-media-insights.csv`](./02-Social-media-insights.csv) — Spreadsheet (CSV)
+- [`02-Social-media-insights.xlsx`](./02-Social-media-insights.xlsx) — Spreadsheet (XLSX)
+- [`02-Social-media-insights.pptx`](./02-Social-media-insights.pptx) — Slide deck (PPTX)

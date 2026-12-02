@@ -52,3 +52,7 @@ Nexlevr is a free proof-of-work internship platform for students that partners w
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`03-AI-helper-for-the-internship.py`](./03-AI-helper-for-the-internship.py) — Source code

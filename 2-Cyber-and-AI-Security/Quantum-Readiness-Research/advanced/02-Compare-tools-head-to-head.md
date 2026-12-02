@@ -60,3 +60,10 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`02-Compare-tools-head-to-head.csv`](./02-Compare-tools-head-to-head.csv) — Spreadsheet (CSV)
+- [`02-Compare-tools-head-to-head.xlsx`](./02-Compare-tools-head-to-head.xlsx) — Spreadsheet (XLSX)
+- [`02-Compare-tools-head-to-head-post.md`](./02-Compare-tools-head-to-head-post.md) — Post caption
+- [`02-Compare-tools-head-to-head-post.png`](./02-Compare-tools-head-to-head-post.png) — Post graphic (PNG)

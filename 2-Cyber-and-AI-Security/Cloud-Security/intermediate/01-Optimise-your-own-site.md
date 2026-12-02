@@ -49,3 +49,7 @@ PayNest is a prepaid-wallet fintech app with a public web dashboard, a support c
 **Recommendation.** Do the smallest useful version first, measure one number before and after, and keep a human on anything customer- or money-facing.
 
 **Evidence attached:** screenshot(s) of the artefact, the before/after number, and a public link to this document.
+
+## Artifacts
+
+- [`01-Optimise-your-own-site.js`](./01-Optimise-your-own-site.js) — Source code

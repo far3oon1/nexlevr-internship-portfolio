@@ -51,3 +51,9 @@ Built for the @nexlevr proof-of-work internship. Link in comments. #buildinpubli
 ```
 
 **Attach:** 1–3 screenshots of the real artefact + the link.
+
+## Artifacts
+
+- [`03-5-slide-carousel.html`](./03-5-slide-carousel.html) — Design mockup (HTML)
+- [`03-5-slide-carousel-post.md`](./03-5-slide-carousel-post.md) — Post caption
+- [`03-5-slide-carousel-post.png`](./03-5-slide-carousel-post.png) — Post graphic (PNG)

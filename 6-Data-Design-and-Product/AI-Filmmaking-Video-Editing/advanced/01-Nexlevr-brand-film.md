@@ -21,3 +21,8 @@
 | 35–40s | CTA | logo + @nexlevr | "follow for more" |
 
 **Shot list:** 6–8 shots, 2–4s each. **Edit:** 1080p, 9:16, burned-in captions, loudness normalised, tagged @nexlevr.
+
+## Artifacts
+
+- [`01-Nexlevr-brand-film-storyboard.md`](./01-Nexlevr-brand-film-storyboard.md) — Storyboard
+- [`01-Nexlevr-brand-film-animatic.html`](./01-Nexlevr-brand-film-animatic.html) — Animatic (3 scenes)
